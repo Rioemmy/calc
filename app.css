@@ -1,0 +1,111 @@
+
+/*-----universal-----*/
+
+body{
+   box-sizing: border-box;
+   background: #77A1D3;  /* fallback for old browsers */
+   background: -webkit-linear-gradient(to top, #E684AE, #79CBCA, #77A1D3);  /* Chrome 10-25, Safari 5.1-6 */
+   background: linear-gradient(to top, #E684AE, #79CBCA, #77A1D3); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+}
+
+.calcAlign {
+    height: 100vh;
+    display: grid;
+    justify-content: center;
+    align-content: center;
+}
+
+:root{
+    --primary-color :#d5d5d5 ;
+    --grey-tint :#000000 ;
+    --grey-color : #2e2e2e ;
+    --grey-shade : #5a5a5a ;
+    --secondary-color :#ee910d ;
+
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--grey-tint);
+    border-radius: 50px;
+    width: 250px;
+}
+
+.calculator {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+
+/*-----general styling-----*/
+
+
+button{
+    border-radius: 50%;
+    height:40px;
+    width: 40px;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--primary-color);
+    background-color: var(--grey-color);
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #201d19;
+    transition: 0.2s;
+}
+
+.specialKeys {
+    background-color: var(--grey-shade);
+}
+
+.operators {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+}
+
+/* hover state */
+.operators:hover {
+    background-color: #eba23d;
+}
+
+input {
+    font-size: 32px;
+    text-align: right;
+    font-weight: 500;
+}
+
+
+/*-----single elements-----*/
+
+
+#display{
+ margin: 35px auto;
+ padding-top: 30px;
+ max-width: 190px;
+ border-radius: 10px;
+ border: none;
+ background-color: var(--primary-color);
+
+}
+
+/* the backspace icon */
+img{
+    width: 20px ;
+}
+
+.zero {
+    grid-column: span 2;
+    width: 100%;
+    border-radius: 50px;
+}
+
+
